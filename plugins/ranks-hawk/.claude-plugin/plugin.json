@@ -1,0 +1,8 @@
+{
+  "name": "ranks-hawk",
+  "displayName": "Ranks Hawk",
+  "version": "1.0.0",
+  "description": "Ranks Hawk watches your competitors' search rankings, scores every keyword by how beatable it actually is, and hands your team a prioritized list to act on — instead of a raw data dump you have to triage yourself. Bundles a weekly SEO check-in, content-target finder, backlink outreach prep, content decay audit, and competitor deep-dive skill on top of Ranks Hawk's 15 read-only MCP tools.",
+  "author": { "name": "Ranks Hawk", "url": "https://www.rankshawk.com" },
+  "license": "MIT"
+}

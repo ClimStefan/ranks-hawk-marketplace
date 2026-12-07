@@ -1,0 +1,15 @@
+{
+  "name": "ranks-hawk-marketplace",
+  "description": "Ranks Hawk plugins for Claude Code",
+  "owner": {
+    "name": "Ranks Hawk",
+    "url": "https://www.rankshawk.com"
+  },
+  "plugins": [
+    {
+      "name": "ranks-hawk",
+      "source": "./plugins/ranks-hawk",
+      "description": "Competitor SEO intelligence — keyword opportunities, content gaps, backlink targets, and AI-mention gaps from your Ranks Hawk account"
+    }
+  ]
+}
